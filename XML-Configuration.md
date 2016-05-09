@@ -1,0 +1,1 @@
+All of the content in Armok Vision is set by a set of XML and TXT files found under `Armok Vision_Data\StreamingAssets`
