@@ -45,4 +45,21 @@ These are all the currently valid root tags:
 * `shapeTextures` Normal, AO, and Alpha maps are set here.
 * `tileMeshes` This is where the meshes for all landscape elements is defined. This includes natural terrain, tree trunks and branches, constructions, etc.
 
+All of these simply use the singular form for individual items in the list.
+
+The next sub-tags of note are `<material/>` and `<subObject/>`. The first one determines which material the color is applied to, while the subObject tag lists any further customizations that can be done within this material. In this case, the NONE material (a special case for models to define no material used) gets a flat grey color, but if the tile is also any type of branch, twig, tree, or sapling, then anything with the NONE material gets green instead.
+
+The material tag can be replaced with any other valid tag that defines where something can be used, but all siblings need to use the same type. So you cannot have one color for any marble, and the next color in the list being for any floors, because there's no way to chose between them. Armok Vision will just discard the floor tag in the second one, and complain about a lack of material tag.
+
+For map tiles, these are the available tags that can be used to chose which option go pick:
+
+* `buildingPosition`
+* `buildingType`
+* `designation`
+* `growth`
+* `item`
+* `material`
+* `ramp`
+* `random`
+* `tiletype`
 
