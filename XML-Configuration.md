@@ -53,13 +53,13 @@ The material tag can be replaced with any other valid tag that defines where som
 
 For map tiles, these are the available tags that can be used to chose which option go pick:
 
-* `buildingPosition`
-* `buildingType`
-* `designation`
-* `growth`
-* `item`
-* `material`
-* `ramp`
-* `random`
-* `tiletype`
+* `buildingPosition` For multi-tile buildings, you will want to have a different model for each tile of the building. This is used for `subObject`s of `buildingType`s to set that. Note that this gets automatically rotated for any buildings that can rotate, such as bridges, pumps, etc.
+* `buildingType` Which building is constructed on the tile.
+* `designation` If the tile is marked for digging, hidden, etc. This hides any other mesh that would be used in the tile.
+* `growth` For setting the model to be used with tree growths, like flowers, fruits, leaves, etc.
+* `item` For constructions, allows you to chose based on what item type the construction if made from, such as boulders, or blocks.
+* `material` This can either be the material of the tile, or of the building, etc. Most useful for colors and textures, but can be used for models in special cases.
+* `ramp` Used to specify which of the 26 ramp configurations to use it for.
+* `random` Any of the available options are chosen randomly, based on position.
+* `tiletype` The options are chosen based on the tile type of the landscape. Floor, wall, etc.
 
