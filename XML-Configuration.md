@@ -40,7 +40,7 @@ These are all the currently valid root tags:
 
 * `buildingMeshes` This defines the model files to use for any constructed building. You can also define any textures used per-building in the same file. Uses [[MeshContent]]
 * `buildingShapeTextures` Mostly depreciated, this is for setting normal, AO, and alpha maps for constructed buildings. It's easier to just define them in the same file as the meshes.
-* `colors` Used to define the RGB colors for all materials, and a few other things. These are merged with the textures defined in `materialTextures` using overlay blending (black and white stay black and white, while mid-tones are colored) to get the final texture for all materials.
+* `colors` Used to define the RGB colors for all materials, and a few other things. These are merged with the textures defined in `materialTextures` using overlay blending (black and white stay black and white, while mid-tones are colored) to get the final texture for all materials. Uses [[ColorContent]]
 * `designationMeshes` Used to define meshes to use for digging, etc, designations, as well as hidden areas. Uses [[MeshContent]]
 * `growthMeshes` Meshes for tree leaves, fruits, and flowers. These tend to be seasonal. Uses [[MeshContent]]
 * `materialTextures` Albedo and Specular roughness textures for different materials are set here
