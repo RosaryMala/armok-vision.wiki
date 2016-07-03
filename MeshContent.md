@@ -21,17 +21,14 @@ For example, a mesh for an ore tile could use one material for the ore, while th
 
 ##Valid object names
 
-Name|Purpose
----|---
-    StaticMaterial|
-    BaseMaterial|
-    LayerMaterial|
-    VeinMaterial|
-    GrowthMaterial|
-    GrowthMaterial1|
-    GrowthMaterial2|
-    GrowthMaterial3|
-    BuildingMaterial|
+Name|Purpose|Used on|Shader
+---|---|---|---
+StaticMaterial|Topmost material of the tile. This is what is shown in the game.|Landscape Tiles|Opaque
+BaseMaterial|Tile material minus constructions.|Landscape Tiles|Opaque
+LayerMaterial|Tile material minus any mineral veins.|Landscape Tiles|Opaque
+VeinMaterial|Material of the mineral vein, if any.|Landscape Tiles|Opaque
+GrowthMaterial|Material of plant growths, like leaves and fruits.|Growth Tiles|Opaque
+BuildingMaterial|
     NoMaterial|
     NoMaterialBuilding|
     StaticCutout|
@@ -39,9 +36,6 @@ Name|Purpose
     LayerCutout|
     VeinCutout|
     GrowthCutout|
-    GrowthCutout1|
-    GrowthCutout2|
-    GrowthCutout3|
     BuildingMaterialCutout|
     NoMaterialCutout|
     NoMaterialBuildingCutout|
