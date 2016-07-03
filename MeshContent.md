@@ -12,7 +12,7 @@ Used to define any 3D models used by Armok Vision.
 `illumination`  |Relative path to a Self-Illumination Map to use for this mesh.                                 |Any PNG or JPG file.
 `pattern`       |Relative path to a Pattern Map to use on portions of this mesh that are not material-textured. |Any PNG or JPG file.
 `specular`      |Relative path to a Specular Map to use on portions of this mesh that are not material-textured. |Any PNG or JPG file.
-`rotation`
+`rotation`      |Defines how, if at all, the tile should be rotated around its own center.                      |See Below
 
 #OBJ File requirements
 Meshes need to fill a 2x2x3 box, with the origin of the file at bottom-center.
@@ -60,3 +60,18 @@ This is for objects like grates, and foliage, which need transparency with sharp
 
 ##Semitransparent
 This is for materials like glass and gems, which need to be partially transparent. This shader does not cast any shadows, making it good for windows.
+
+#Rotation
+Tiles can be rotated around their own center, according to the surrounding tiles. These are the possible values:
+
+Rotation Type|Usage
+---|---
+`None`|No rotation is applied.
+`AwayFromWall`|The model is rotated to face away from any adjascent walls, in 45 degree steps.
+`Door`|The model is rotated to align itself between surrounding walls. Mainly for doors.
+`BuildingDirection`|Some buildings, such as drawbridges, and mechanics, can be built rotated in the game. Use this to have the model respect that.
+`Random`|The model is randomly rotated around the vertical axis.
+`Random90`|The model is randomly rotated around the vertical axis in 90 degree steps.
+`TreeFlat`|The model is rotated horizontally to face outwards from the center of the tree.
+`TreeRound`|The model is rotated to face away from the tree base.
+`TreeRoundTall`|The model is rotated to face away from the tree base, but adjusted to look better on taller trees.
