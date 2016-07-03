@@ -59,7 +59,7 @@ For map tiles, these are the available tags that can be used to chose which opti
 
 Tag|Description|Wiki Page
 ---|---|---
-`buildingPosition`|For multi-tile buildings, you will want to have a different model for each tile of the building. This is used for `subObject`s of `buildingType`s to set that. Note that this gets automatically rotated for any buildings that can rotate, such as bridges, pumps, etc.
+`buildingPosition`|For multi-tile buildings, you will want to have a different model for each tile of the building. This is used for `subObject` of `buildingType` to set that. Note that this gets automatically rotated for any buildings that can rotate, such as bridges, pumps, etc.
 `buildingType`|Which building is constructed on the tile.
 `designation`|If the tile is marked for digging, hidden, etc. This hides any other mesh that would be used in the tile.
 `growth`|For setting the model to be used with tree growths, like flowers, fruits, leaves, etc.
