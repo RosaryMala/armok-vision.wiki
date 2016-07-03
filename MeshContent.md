@@ -1,6 +1,6 @@
 Used to define any 3D models used by Armok Vision.
 
-**Valid Attributes:**
+#Valid Attributes:
 
 **Attribute**   |**Description**                                                                                |**Valid Values**
 ----------------|-----------------------------------------------------------------------------------------------|---
@@ -12,3 +12,5 @@ Used to define any 3D models used by Armok Vision.
 `illumination`  |Relative path to a Self-Illumination Map to use for this mesh.                                 |Any PNG or JPG file.
 `pattern`       |Relative path to a Pattern Map to use on portions of this mesh that are not material-textured. |Any PNG or JPG file.
 `specular`      |Relative path to a Specular Map to use on portions of this mesh that are not material-textured. |Any PNG or JPG file.
+
+#OBJ File requirements
