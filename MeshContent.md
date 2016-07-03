@@ -28,22 +28,22 @@ BaseMaterial|Tile material minus constructions.|Landscape Tiles|Opaque
 LayerMaterial|Tile material minus any mineral veins.|Landscape Tiles|Opaque
 VeinMaterial|Material of the mineral vein, if any.|Landscape Tiles|Opaque
 GrowthMaterial|Material of plant growths, like leaves and fruits.|Growth Tiles|Opaque
-BuildingMaterial|
-    NoMaterial|
-    NoMaterialBuilding|
-    StaticCutout|
-    BaseCutout|
-    LayerCutout|
-    VeinCutout|
-    GrowthCutout|
-    BuildingMaterialCutout|
-    NoMaterialCutout|
-    NoMaterialBuildingCutout|
-    StaticTransparent|
-    BaseTransparent|
-    LayerTransparent|
-    VeinTransparent|
-    GrowthTransparent|
-    BuildingMaterialTransparent|
-    NoMaterialTransparent|
-    NoMaterialBuildingTransparent|
+BuildingMaterial|Material of workshops, furniture, etc.|Building Tiles|Opaque
+NoMaterial|Parts of the mesh that are not effected by the tile material.|Landscape Tiles|Opaque
+NoMaterialBuilding|
+StaticCutout|
+BaseCutout|
+LayerCutout|
+VeinCutout|
+GrowthCutout|
+BuildingMaterialCutout|
+NoMaterialCutout|
+NoMaterialBuildingCutout|
+StaticTransparent|
+BaseTransparent|
+LayerTransparent|
+VeinTransparent|
+GrowthTransparent|
+BuildingMaterialTransparent|
+NoMaterialTransparent|
+NoMaterialBuildingTransparent|
