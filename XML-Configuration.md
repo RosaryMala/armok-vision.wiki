@@ -16,6 +16,7 @@ This will start with `Colors/index.txt` and read through it in the same fashion.
 
 Eventually, it will reach an XML file, which can look something like this:
 
+```xml
 	<?xml version="1.0"?>
 	<colors>
 		<color red="128" green="128" blue="128">
@@ -31,6 +32,7 @@ Eventually, it will reach an XML file, which can look something like this:
 			<material token="GLASS_GREEN" />
 		</color>
 	</colors>
+```
 
 The first tag, `<colors>`, indicates that this file is defining colors, mostly for materials, though they can be defined for anything, really.
 
