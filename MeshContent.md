@@ -14,3 +14,42 @@ Used to define any 3D models used by Armok Vision.
 `specular`      |Relative path to a Specular Map to use on portions of this mesh that are not material-textured. |Any PNG or JPG file.
 
 #OBJ File requirements
+Meshes need to fill a 2x2x3 box, with the origin of the file at bottom-center.
+
+The mesh needs to be split up into different objects depending on which part of the mesh should get which material.
+For example, a mesh for an ore tile could use one material for the ore, while the rest of the tile would get the material of the surrounding layer stone.
+
+##Valid object names
+
+Name|Purpose
+---|---
+    StaticMaterial|
+    BaseMaterial|
+    LayerMaterial|
+    VeinMaterial|
+    GrowthMaterial|
+    GrowthMaterial1|
+    GrowthMaterial2|
+    GrowthMaterial3|
+    BuildingMaterial|
+    NoMaterial|
+    NoMaterialBuilding|
+    StaticCutout|
+    BaseCutout|
+    LayerCutout|
+    VeinCutout|
+    GrowthCutout|
+    GrowthCutout1|
+    GrowthCutout2|
+    GrowthCutout3|
+    BuildingMaterialCutout|
+    NoMaterialCutout|
+    NoMaterialBuildingCutout|
+    StaticTransparent|
+    BaseTransparent|
+    LayerTransparent|
+    VeinTransparent|
+    GrowthTransparent|
+    BuildingMaterialTransparent|
+    NoMaterialTransparent|
+    NoMaterialBuildingTransparent|
