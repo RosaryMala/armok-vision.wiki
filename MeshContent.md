@@ -67,7 +67,7 @@ Tiles can be rotated around their own center, according to the surrounding tiles
 Rotation Type|Usage
 ---|---
 `None`|No rotation is applied.
-`AwayFromWall`|The model is rotated to face away from any adjascent walls, in 45 degree steps.
+`AwayFromWall`|The model is rotated to face away from any adjacent walls, in 45 degree steps.
 `Door`|The model is rotated to align itself between surrounding walls. Mainly for doors.
 `BuildingDirection`|Some buildings, such as drawbridges, and mechanics, can be built rotated in the game. Use this to have the model respect that.
 `Random`|The model is randomly rotated around the vertical axis.
