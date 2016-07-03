@@ -1,6 +1,7 @@
 Used to define any 3D models used by Armok Vision.
 
 Textures can be defined per-mesh, in which case, any other outside definition is ignored, with the exception of pattern and specular maps, which are only applied on parts of the mesh labled as NoMaterial, and similar variants.
+Note that if one texture from a group is defined (Either NormalContent, TextureContent, or SpecialContent) all other textures also need to be defined as well.
 
 #Valid Attributes:
 
