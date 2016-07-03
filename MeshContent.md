@@ -12,6 +12,7 @@ Used to define any 3D models used by Armok Vision.
 `illumination`  |Relative path to a Self-Illumination Map to use for this mesh.                                 |Any PNG or JPG file.
 `pattern`       |Relative path to a Pattern Map to use on portions of this mesh that are not material-textured. |Any PNG or JPG file.
 `specular`      |Relative path to a Specular Map to use on portions of this mesh that are not material-textured. |Any PNG or JPG file.
+`rotation`
 
 #OBJ File requirements
 Meshes need to fill a 2x2x3 box, with the origin of the file at bottom-center.
@@ -39,11 +40,23 @@ Name|Purpose|Used on|Shader
 `BuildingMaterialCutout`|Material of workshops, furniture, etc.|Building Tiles|Stencil
 `NoMaterialCutout`|Parts of the mesh that are not effected by the tile material.|Landscape Tiles|Stencil
 `NoMaterialBuildingCutout`|Parts of buildings that are not effected by the building material.|Building Tiles|Stencil
-`StaticTransparent`|
-`BaseTransparent`|
-`LayerTransparent`|
-`VeinTransparent`|
-`GrowthTransparent`|
-`BuildingMaterialTransparent`|
-`NoMaterialTransparent`|
-`NoMaterialBuildingTransparent`|
+`StaticTransparent`|Topmost material of the tile. This is what is shown in the game.|Landscape Tiles|Semitransparent
+`BaseTransparent`|Tile material minus constructions.|Landscape Tiles|Semitransparent
+`LayerTransparent`|Tile material minus any mineral veins.|Landscape Tiles|Semitransparent
+`VeinTransparent`|Material of the mineral vein, if any.|Landscape Tiles|Semitransparent
+`GrowthTransparent`|Material of plant growths, like leaves and fruits.|Growth Tiles|Semitransparent
+`BuildingMaterialTransparent`|Material of workshops, furniture, etc.|Building Tiles|Semitransparent
+`NoMaterialTransparent`|Parts of the mesh that are not effected by the tile material.|Landscape Tiles|Semitransparent
+`NoMaterialBuildingTransparent`|Parts of buildings that are not effected by the building material.|Building Tiles|Semitransparent
+
+#Shaders
+There are three shaders that tile meshes can use, Opaque, Stencil, and Semitransparent.
+
+##Opaque
+This is the default shader for everything. It does not support the alpha channel. Unless otherwise needed, everything should use this shader.
+
+##Stencil
+This is for objects like grates, and foliage, which need transparency with sharp edges, and don't need anything to be partially transparent. 
+
+##Semitransparent
+This is for materials like glass and gems, which need to be partially transparent. This shader does not cast any shadows, making it good for windows.
