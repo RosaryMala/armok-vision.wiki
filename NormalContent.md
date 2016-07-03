@@ -10,4 +10,4 @@ Attribute|Description|Valid Values
 ---|---|---
 `normal`|Normal map.|Any PNG or JPG file.
 `alpha`|Alpha map. Black is transparent, white is opaque. Grey is partially transparent, if the shader supports it.|Any greyscale PNG or JPG file.
-`occlusion`|Sets how much each part of the model is exposed to ambient light, such as when it is in shadow.Any greyscale PNG or JPG file.
+`occlusion`|Sets how much each part of the model is exposed to ambient light, such as when it is in shadow.|Any greyscale PNG or JPG file.
