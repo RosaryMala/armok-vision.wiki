@@ -23,27 +23,27 @@ For example, a mesh for an ore tile could use one material for the ore, while th
 
 Name|Purpose|Used on|Shader
 ---|---|---|---
-StaticMaterial|Topmost material of the tile. This is what is shown in the game.|Landscape Tiles|Opaque
-BaseMaterial|Tile material minus constructions.|Landscape Tiles|Opaque
-LayerMaterial|Tile material minus any mineral veins.|Landscape Tiles|Opaque
-VeinMaterial|Material of the mineral vein, if any.|Landscape Tiles|Opaque
-GrowthMaterial|Material of plant growths, like leaves and fruits.|Growth Tiles|Opaque
-BuildingMaterial|Material of workshops, furniture, etc.|Building Tiles|Opaque
-NoMaterial|Parts of the mesh that are not effected by the tile material.|Landscape Tiles|Opaque
-NoMaterialBuilding|
-StaticCutout|
-BaseCutout|
-LayerCutout|
-VeinCutout|
-GrowthCutout|
-BuildingMaterialCutout|
-NoMaterialCutout|
-NoMaterialBuildingCutout|
-StaticTransparent|
-BaseTransparent|
-LayerTransparent|
-VeinTransparent|
-GrowthTransparent|
-BuildingMaterialTransparent|
-NoMaterialTransparent|
-NoMaterialBuildingTransparent|
+`StaticMaterial`|Topmost material of the tile. This is what is shown in the game.|Landscape Tiles|Opaque
+`BaseMaterial`|Tile material minus constructions.|Landscape Tiles|Opaque
+`LayerMaterial`|Tile material minus any mineral veins.|Landscape Tiles|Opaque
+`VeinMaterial`|Material of the mineral vein, if any.|Landscape Tiles|Opaque
+`GrowthMaterial`|Material of plant growths, like leaves and fruits.|Growth Tiles|Opaque
+`BuildingMaterial`|Material of workshops, furniture, etc.|Building Tiles|Opaque
+`NoMaterial`|Parts of the mesh that are not effected by the tile material.|Landscape Tiles|Opaque
+`NoMaterialBuilding`|Parts of buildings that are not effected by the building material.|Building Tiles|Opaque
+`StaticCutout`|Topmost material of the tile. This is what is shown in the game.|Landscape Tiles|Cutout
+`BaseCutout`|Tile material minus constructions.|Landscape Tiles|Stencil
+`LayerCutout`|Tile material minus any mineral veins.|Landscape Tiles|Stencil
+`VeinCutout`|Material of the mineral vein, if any.|Landscape Tiles|Stencil
+`GrowthCutout`|Material of plant growths, like leaves and fruits.|Growth Tiles|Stencil
+`BuildingMaterialCutout`|Material of workshops, furniture, etc.|Building Tiles|Stencil
+`NoMaterialCutout`|Parts of the mesh that are not effected by the tile material.|Landscape Tiles|Stencil
+`NoMaterialBuildingCutout`|Parts of buildings that are not effected by the building material.|Building Tiles|Stencil
+`StaticTransparent`|
+`BaseTransparent`|
+`LayerTransparent`|
+`VeinTransparent`|
+`GrowthTransparent`|
+`BuildingMaterialTransparent`|
+`NoMaterialTransparent`|
+`NoMaterialBuildingTransparent`|
