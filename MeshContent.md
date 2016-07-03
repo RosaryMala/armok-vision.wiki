@@ -1,7 +1,7 @@
 Used to define any 3D models used by Armok Vision.
 
 Textures can be defined per-mesh, in which case, any other outside definition is ignored, with the exception of pattern and specular maps, which are only applied on parts of the mesh labled as NoMaterial, and similar variants.
-Note that if one texture from a group is defined (Either NormalContent, TextureContent, or SpecialContent) all other textures also need to be defined as well.
+Note that if one texture from a group is defined (Either [[NormalContent]], [[TextureContent]], or [[SpecialMapContent]]) all other textures also need to be defined as well.
 
 #Valid Attributes:
 
@@ -11,8 +11,8 @@ Attribute|Description|Valid Values
 `normal`|See [[NormalContent]]|Any PNG or JPG file.
 `occlusion`|See [[NormalContent]]|Any PNG or JPG file.
 `alpha`|See [[NormalContent]]|Any PNG or JPG file.
-`metallic`|Relative path to a Metallic Map to use for this mesh.|Any PNG or JPG file.
-`illumination`|Relative path to a Self-Illumination Map to use for this mesh.|Any PNG or JPG file.
+`metallic`|See [[SpecialMapContent]]|Any PNG or JPG file.
+`illumination`|See [[SpecialMapContent]]|Any PNG or JPG file.
 `pattern`|See [[TextureContent]]|Any PNG or JPG file.
 `specular`|See [[TextureContent]]|Any PNG or JPG file.
 `rotation`|Defines how, if at all, the tile should be rotated around its own center.|See Below
