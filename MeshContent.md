@@ -1,18 +1,20 @@
 Used to define any 3D models used by Armok Vision.
 
+Textures can be defined per-mesh, in which case, any other outside definition is ignored, with the exception of pattern and specular maps, which are only applied on parts of the mesh labled as NoMaterial, and similar variants.
+
 #Valid Attributes:
 
-**Attribute**   |**Description**                                                                                |**Valid Values**
-----------------|-----------------------------------------------------------------------------------------------|---
-`file`          |Relative path to an OBJ file to use for the mesh.                                              |Any OBJ file
-`normal`        |Relative path to a Normal Map to use for the mesh.                                             |Any PNG or JPG file.
-`occlusion`     |Relative path to an Ambient Occlusion Map to use for this mesh.                                |Any PNG or JPG file.
-`alpha`         |Relative path to an Alpha Map to use for this mesh.                                            |Any PNG or JPG file.
-`metallic`      |Relative path to a Mettalic Map to use for this mesh.                                          |Any PNG or JPG file.
-`illumination`  |Relative path to a Self-Illumination Map to use for this mesh.                                 |Any PNG or JPG file.
-`pattern`       |Relative path to a Pattern Map to use on portions of this mesh that are not material-textured. |Any PNG or JPG file.
-`specular`      |Relative path to a Specular Map to use on portions of this mesh that are not material-textured. |Any PNG or JPG file.
-`rotation`      |Defines how, if at all, the tile should be rotated around its own center.                      |See Below
+Attribute|Description|Valid Values
+---|---|---
+`file`|Relative path to an OBJ file to use for the mesh.|Any OBJ file
+`normal`|See [[NormalContent]]|Any PNG or JPG file.
+`occlusion`|See [[NormalContent]]|Any PNG or JPG file.
+`alpha`|See [[NormalContent]]|Any PNG or JPG file.
+`metallic`|Relative path to a Metallic Map to use for this mesh.|Any PNG or JPG file.
+`illumination`|Relative path to a Self-Illumination Map to use for this mesh.|Any PNG or JPG file.
+`pattern`|See [[TextureContent]]|Any PNG or JPG file.
+`specular`|See [[TextureContent]]|Any PNG or JPG file.
+`rotation`|Defines how, if at all, the tile should be rotated around its own center.|See Below
 
 #OBJ File requirements
 Meshes need to fill a 2x2x3 box, with the origin of the file at bottom-center.
