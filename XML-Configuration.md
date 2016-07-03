@@ -19,18 +19,18 @@ Eventually, it will reach an XML file, which can look something like this:
 ```xml
 <?xml version="1.0"?>
 <colors>
-	<color red="128" green="128" blue="128">
-		<material token="NONE" />
-		<subObject red="80" green="220" blue="80">
-			<tiletype token="BRANCH:*:*:*:*" />
-			<tiletype token="TWIG:*:*:*:*" />
-			<tiletype token="SHRUB:*:*:*:*" />
-			<tiletype token="SAPLING:*:*:*:*" />
-		</subObject>
-	</color>
-	<color red="79" green="205" blue="88">
-		<material token="GLASS_GREEN" />
-	</color>
+    <color red="128" green="128" blue="128">
+        <material token="NONE" />
+        <subObject red="80" green="220" blue="80">
+            <tiletype token="BRANCH:*:*:*:*" />
+            <tiletype token="TWIG:*:*:*:*" />
+            <tiletype token="SHRUB:*:*:*:*" />
+            <tiletype token="SAPLING:*:*:*:*" />
+        </subObject>
+    </color>
+    <color red="79" green="205" blue="88">
+        <material token="GLASS_GREEN" />
+    </color>
 </colors>
 ```
 
