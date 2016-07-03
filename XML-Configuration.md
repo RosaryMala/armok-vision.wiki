@@ -45,7 +45,7 @@ Tag|Description|Wiki Page
 `colors`|Used to define the RGB colors for all materials, and a few other things. These are merged with the textures defined in `materialTextures` using overlay blending (black and white stay black and white, while mid-tones are colored) to get the final texture for all materials.|[[ColorContent]]
 `designationMeshes`|Used to define meshes to use for digging, etc, designations, as well as hidden areas.|[[MeshContent]]
 `growthMeshes`|Meshes for tree leaves, fruits, and flowers. These tend to be seasonal.|[[MeshContent]]
-`materialTextures`|Albedo and Specular roughness textures for different materials are set here
+`materialTextures`|Albedo and Specular roughness textures for different materials are set here[[TextureContent]]
 `shapeTextures`|Normal, AO, and Alpha maps are set here.
 `tileMeshes`|This is where the meshes for all landscape elements is defined. This includes natural terrain, tree trunks and branches, constructions, etc.|[[MeshContent]]
 
