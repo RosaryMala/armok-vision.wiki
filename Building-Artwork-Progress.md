@@ -1,7 +1,7 @@
 This page is for keeping track of the artwork status of all the buildings in the game.
 
 Building ID|Placeholder|Basic|Detailed
----|---|---
+---|---|---|---
 Chair|[ ]|[ ]|[ ]
 Bed|[ ]|[ ]|[ ]
 Table|[ ]|[ ]|[ ]
