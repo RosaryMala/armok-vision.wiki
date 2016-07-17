@@ -1,5 +1,9 @@
 This page is for keeping track of the artwork status of all the buildings in the game.
 
+**Placeholder:** There is some sort of model for the building, but it isn't in any way representative of the looks of the building in question.
+**Basic:** Not a final model, but a player can tell by looking at it what building it's supposed to be.
+**Detailed:** The building is of finished quality, and no more work is needed on it.
+
 Building ID|Placeholder|Basic|Detailed
 ---|---|---|---
 Chair|[x]|[x]|[ ]
