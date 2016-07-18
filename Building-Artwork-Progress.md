@@ -8,210 +8,210 @@ This page is for keeping track of the artwork status of all the buildings in the
 
 Building ID|Placeholder|Basic|Detailed
 ---|---|---|---
-Chair|[x]|[x]|[ ]
-Bed|[x]|[ ]|[ ]
-Table|[x]|[x]|[ ]
-Coffin|[ ]|[ ]|[ ]
-FarmPlot|[ ]|[ ]|[ ]
-Furnace|[x]|[x]|[ ]
-Furnace_WoodFurnace|[ ]|[ ]|[ ]
-Furnace_Smelter|[ ]|[ ]|[ ]
-Furnace_GlassFurnace|[ ]|[ ]|[ ]
-Furnace_Kiln|[ ]|[ ]|[ ]
-Furnace_MagmaSmelter|[ ]|[ ]|[ ]
-Furnace_MagmaGlassFurnace|[ ]|[ ]|[ ]
-Furnace_MagmaKiln|[ ]|[ ]|[ ]
-Furnace_Custom|[ ]|[ ]|[ ]
-TradeDepot|[ ]|[ ]|[ ]
-Shop|[ ]|[ ]|[ ]
-Shop_GeneralStore|[ ]|[ ]|[ ]
-Shop_CraftsMarket|[ ]|[ ]|[ ]
-Shop_ClothingShop|[ ]|[ ]|[ ]
-Shop_ExoticClothingShop|[ ]|[ ]|[ ]
-Door|[ ]|[ ]|[ ]
-Floodgate|[ ]|[ ]|[ ]
-Box|[x]|[x]|[ ]
-Weaponrack|[ ]|[ ]|[ ]
-Armorstand|[ ]|[ ]|[ ]
-Workshop|[ ]|[ ]|[ ]
-Workshop_Carpenters|[ ]|[ ]|[ ]
-Workshop_Farmers|[x]|[ ]|[ ]
-Workshop_Masons|[x]|[x]|[ ]
-Workshop_Craftsdwarfs|[x]|[ ]|[ ]
-Workshop_Jewelers|[x]|[x]|[ ]
-Workshop_MetalsmithsForge|[x]|[ ]|[ ]
-Workshop_MagmaForge|[x]|[ ]|[ ]
-Workshop_Bowyers|[x]|[ ]|[ ]
-Workshop_Mechanics|[x]|[ ]|[ ]
-Workshop_Siege|[x]|[ ]|[ ]
-Workshop_Butchers|[x]|[ ]|[ ]
-Workshop_Leatherworks|[x]|[ ]|[ ]
-Workshop_Tanners|[x]|[ ]|[ ]
-Workshop_Clothiers|[x]|[ ]|[ ]
-Workshop_Fishery|[x]|[ ]|[ ]
-Workshop_Still|[x]|[ ]|[ ]
-Workshop_Loom|[x]|[ ]|[ ]
-Workshop_Quern|[ ]|[ ]|[ ]
-Workshop_Kennels|[ ]|[ ]|[ ]
-Workshop_Kitchen|[x]|[ ]|[ ]
-Workshop_Ashery|[x]|[ ]|[ ]
-Workshop_Dyers|[x]|[ ]|[ ]
-Workshop_Millstone|[ ]|[ ]|[ ]
-Workshop_Custom|[ ]|[ ]|[ ]
-SOAP_MAKER|[x]|[ ]|[ ]
-SCREW_PRESS|[ ]|[ ]|[ ]
-Workshop_Tool|[x]|[ ]|[ ]
-Cabinet|[x]|[x]|[ ]
-Statue|[x]|[ ]|[ ]
-WindowGlass|[x]|[ ]|[ ]
-WindowGem|[x]|[ ]|[ ]
-Well|[x]|[ ]|[ ]
-Bridge|[x]|[ ]|[ ]
-RoadDirt|[ ]|[ ]|[ ]
-RoadPaved|[ ]|[ ]|[ ]
-SiegeEngine|[ ]|[ ]|[ ]
-SiegeEngine_Catapult|[ ]|[ ]|[ ]
-SiegeEngine_Ballista|[ ]|[ ]|[ ]
-Trap|[ ]|[ ]|[ ]
-Trap_Lever|[ ]|[ ]|[ ]
-Trap_PressurePlate|[ ]|[ ]|[ ]
-Trap_CageTrap|[ ]|[ ]|[ ]
-Trap_StoneFallTrap|[ ]|[ ]|[ ]
-Trap_WeaponTrap|[ ]|[ ]|[ ]
-Trap_TrackStop|[ ]|[ ]|[ ]
-AnimalTrap|[ ]|[ ]|[ ]
-Support|[x]|[x]|[ ]
-ArcheryTarget|[ ]|[ ]|[ ]
-Chain|[ ]|[ ]|[ ]
-Cage|[ ]|[ ]|[ ]
-Stockpile|[x]|[ ]|[ ]
-Civzone|[x]|[ ]|[ ]
-Civzone_Home|[ ]|[ ]|[ ]
-Civzone_Depot|[ ]|[ ]|[ ]
-Civzone_Stockpile|[ ]|[ ]|[ ]
-Civzone_NobleQuarters|[ ]|[ ]|[ ]
-Civzone_?4?|[ ]|[ ]|[ ]
-Civzone_?5?|[ ]|[ ]|[ ]
-Civzone_?6?|[ ]|[ ]|[ ]
-Civzone_MeadHall|[ ]|[ ]|[ ]
-Civzone_ThroneRoom|[ ]|[ ]|[ ]
-Civzone_ActivityZone|[ ]|[ ]|[ ]
-Civzone_Temple|[ ]|[ ]|[ ]
-Civzone_Kitchen|[ ]|[ ]|[ ]
-Civzone_CaptiveRoom|[ ]|[ ]|[ ]
-Civzone_TowerTop|[ ]|[ ]|[ ]
-Civzone_Courtyard|[ ]|[ ]|[ ]
-Civzone_Treasury|[ ]|[ ]|[ ]
-Civzone_GuardPost|[ ]|[ ]|[ ]
-Civzone_Entrance|[ ]|[ ]|[ ]
-Civzone_SecretLibrary|[ ]|[ ]|[ ]
-Civzone_Library|[ ]|[ ]|[ ]
-Civzone_Plot|[ ]|[ ]|[ ]
-Civzone_MarketStall|[ ]|[ ]|[ ]
-Civzone_?22?|[ ]|[ ]|[ ]
-Civzone_Campground|[ ]|[ ]|[ ]
-Civzone_CommandTent|[ ]|[ ]|[ ]
-Civzone_Tent|[ ]|[ ]|[ ]
-Civzone_CommandTentBld|[ ]|[ ]|[ ]
-Civzone_TentBld|[ ]|[ ]|[ ]
-Civzone_MechanismRoom|[ ]|[ ]|[ ]
-Civzone_DungeonCell|[ ]|[ ]|[ ]
-Civzone_AnimalPit|[ ]|[ ]|[ ]
-Civzone_ClothPit|[ ]|[ ]|[ ]
-Civzone_TanningPit|[ ]|[ ]|[ ]
-Civzone_ClothClothingPit|[ ]|[ ]|[ ]
-Civzone_LeatherClothingPit|[ ]|[ ]|[ ]
-Civzone_BoneCarvingPit|[ ]|[ ]|[ ]
-Civzone_GemCuttingPit|[ ]|[ ]|[ ]
-Civzone_WeaponsmithingPit|[ ]|[ ]|[ ]
-Civzone_BowmakingPit|[ ]|[ ]|[ ]
-Civzone_BlacksmithingPit|[ ]|[ ]|[ ]
-Civzone_ArmorsmithingPit|[ ]|[ ]|[ ]
-Civzone_MetalCraftingPit|[ ]|[ ]|[ ]
-Civzone_LeatherworkingPit|[ ]|[ ]|[ ]
-Civzone_CarpentryPit|[ ]|[ ]|[ ]
-Civzone_StoneworkingPit|[ ]|[ ]|[ ]
-Civzone_ForgingPit|[ ]|[ ]|[ ]
-Civzone_FightingPit|[ ]|[ ]|[ ]
-Civzone_?47?|[ ]|[ ]|[ ]
-Civzone_?48?|[ ]|[ ]|[ ]
-Civzone_?49?|[ ]|[ ]|[ ]
-Civzone_?50?|[ ]|[ ]|[ ]
-Civzone_?51?|[ ]|[ ]|[ ]
-Civzone_?52?|[ ]|[ ]|[ ]
-Civzone_AnimalWorkshop|[ ]|[ ]|[ ]
-Civzone_ClothWorkshop|[ ]|[ ]|[ ]
-Civzone_TanningWorkshop|[ ]|[ ]|[ ]
-Civzone_ClothClothingWorkshop|[ ]|[ ]|[ ]
-Civzone_LeatherClothingWorkshop|[ ]|[ ]|[ ]
-Civzone_BoneCarvingWorkshop|[ ]|[ ]|[ ]
-Civzone_GemCuttingWorkshop|[ ]|[ ]|[ ]
-Civzone_WeaponsmithingWorkshop|[ ]|[ ]|[ ]
-Civzone_BowmakingWorkshop|[ ]|[ ]|[ ]
-Civzone_BlacksmithingWorkshop|[ ]|[ ]|[ ]
-Civzone_ArmorsmithingWorkshop|[ ]|[ ]|[ ]
-Civzone_MetalCraftingWorkshop|[ ]|[ ]|[ ]
-Civzone_LeatherworkingShop|[ ]|[ ]|[ ]
-Civzone_CarpentryWorkshop|[ ]|[ ]|[ ]
-Civzone_StoneworkingWorkshop|[ ]|[ ]|[ ]
-Civzone_ForgingWorkshop|[ ]|[ ]|[ ]
-Weapon|[ ]|[ ]|[ ]
-Wagon|[ ]|[ ]|[ ]
-ScrewPump|[x]|[x]|[ ]
-Construction|[ ]|[ ]|[ ]
-Construction_NONE|[ ]|[ ]|[ ]
-Construction_Fortification|[ ]|[ ]|[ ]
-Construction_Wall|[ ]|[ ]|[ ]
-Construction_Floor|[ ]|[ ]|[ ]
-Construction_UpStair|[ ]|[ ]|[ ]
-Construction_DownStair|[ ]|[ ]|[ ]
-Construction_UpDownStair|[ ]|[ ]|[ ]
-Construction_Ramp|[ ]|[ ]|[ ]
-Construction_TrackN|[ ]|[ ]|[ ]
-Construction_TrackS|[ ]|[ ]|[ ]
-Construction_TrackE|[ ]|[ ]|[ ]
-Construction_TrackW|[ ]|[ ]|[ ]
-Construction_TrackNS|[ ]|[ ]|[ ]
-Construction_TrackNE|[ ]|[ ]|[ ]
-Construction_TrackNW|[ ]|[ ]|[ ]
-Construction_TrackSE|[ ]|[ ]|[ ]
-Construction_TrackSW|[ ]|[ ]|[ ]
-Construction_TrackEW|[ ]|[ ]|[ ]
-Construction_TrackNSE|[ ]|[ ]|[ ]
-Construction_TrackNSW|[ ]|[ ]|[ ]
-Construction_TrackNEW|[ ]|[ ]|[ ]
-Construction_TrackSEW|[ ]|[ ]|[ ]
-Construction_TrackNSEW|[ ]|[ ]|[ ]
-Construction_TrackRampN|[ ]|[ ]|[ ]
-Construction_TrackRampS|[ ]|[ ]|[ ]
-Construction_TrackRampE|[ ]|[ ]|[ ]
-Construction_TrackRampW|[ ]|[ ]|[ ]
-Construction_TrackRampNS|[ ]|[ ]|[ ]
-Construction_TrackRampNE|[ ]|[ ]|[ ]
-Construction_TrackRampNW|[ ]|[ ]|[ ]
-Construction_TrackRampSE|[ ]|[ ]|[ ]
-Construction_TrackRampSW|[ ]|[ ]|[ ]
-Construction_TrackRampEW|[ ]|[ ]|[ ]
-Construction_TrackRampNSE|[ ]|[ ]|[ ]
-Construction_TrackRampNSW|[ ]|[ ]|[ ]
-Construction_TrackRampNEW|[ ]|[ ]|[ ]
-Construction_TrackRampSEW|[ ]|[ ]|[ ]
-Construction_TrackRampNSEW|[ ]|[ ]|[ ]
-Hatch|[ ]|[ ]|[ ]
-GrateWall|[ ]|[ ]|[ ]
-GrateFloor|[ ]|[ ]|[ ]
-BarsVertical|[ ]|[ ]|[ ]
-BarsFloor|[ ]|[ ]|[ ]
-GearAssembly|[x]|[x]|[ ]
-AxleHorizontal|[x]|[x]|[ ]
-AxleVertical|[x]|[x]|[ ]
-WaterWheel|[x]|[x]|[ ]
-Windmill|[x]|[x]|[ ]
-TractionBench|[ ]|[ ]|[ ]
-Slab|[ ]|[ ]|[ ]
-Nest|[ ]|[ ]|[ ]
-NestBox|[ ]|[ ]|[ ]
-Hive|[ ]|[ ]|[ ]
-Rollers|[ ]|[ ]|[ ]
-Instrument|[ ]|[ ]|[ ]
-Bookcase|[ ]|[ ]|[ ]
+Chair|:+1:|:+1:|
+Bed|:+1:||
+Table|:+1:|:+1:|
+Coffin|||
+FarmPlot|||
+Furnace|:+1:|:+1:|
+Furnace_WoodFurnace|||
+Furnace_Smelter|||
+Furnace_GlassFurnace|||
+Furnace_Kiln|||
+Furnace_MagmaSmelter|||
+Furnace_MagmaGlassFurnace|||
+Furnace_MagmaKiln|||
+Furnace_Custom|||
+TradeDepot|||
+Shop|||
+Shop_GeneralStore|||
+Shop_CraftsMarket|||
+Shop_ClothingShop|||
+Shop_ExoticClothingShop|||
+Door|||
+Floodgate|||
+Box|:+1:|:+1:|
+Weaponrack|||
+Armorstand|||
+Workshop|||
+Workshop_Carpenters|||
+Workshop_Farmers|:+1:||
+Workshop_Masons|:+1:|:+1:|
+Workshop_Craftsdwarfs|:+1:||
+Workshop_Jewelers|:+1:|:+1:|
+Workshop_MetalsmithsForge|:+1:||
+Workshop_MagmaForge|:+1:||
+Workshop_Bowyers|:+1:||
+Workshop_Mechanics|:+1:||
+Workshop_Siege|:+1:||
+Workshop_Butchers|:+1:||
+Workshop_Leatherworks|:+1:||
+Workshop_Tanners|:+1:||
+Workshop_Clothiers|:+1:||
+Workshop_Fishery|:+1:||
+Workshop_Still|:+1:||
+Workshop_Loom|:+1:||
+Workshop_Quern|||
+Workshop_Kennels|||
+Workshop_Kitchen|:+1:||
+Workshop_Ashery|:+1:||
+Workshop_Dyers|:+1:||
+Workshop_Millstone|||
+Workshop_Custom|||
+SOAP_MAKER|:+1:||
+SCREW_PRESS|||
+Workshop_Tool|:+1:||
+Cabinet|:+1:|:+1:|
+Statue|:+1:||
+WindowGlass|:+1:||
+WindowGem|:+1:||
+Well|:+1:||
+Bridge|:+1:||
+RoadDirt|||
+RoadPaved|||
+SiegeEngine|||
+SiegeEngine_Catapult|||
+SiegeEngine_Ballista|||
+Trap|||
+Trap_Lever|||
+Trap_PressurePlate|||
+Trap_CageTrap|||
+Trap_StoneFallTrap|||
+Trap_WeaponTrap|||
+Trap_TrackStop|||
+AnimalTrap|||
+Support|:+1:|:+1:|
+ArcheryTarget|||
+Chain|||
+Cage|||
+Stockpile|:+1:||
+Civzone|:+1:||
+Civzone_Home|||
+Civzone_Depot|||
+Civzone_Stockpile|||
+Civzone_NobleQuarters|||
+Civzone_?4?|||
+Civzone_?5?|||
+Civzone_?6?|||
+Civzone_MeadHall|||
+Civzone_ThroneRoom|||
+Civzone_ActivityZone|||
+Civzone_Temple|||
+Civzone_Kitchen|||
+Civzone_CaptiveRoom|||
+Civzone_TowerTop|||
+Civzone_Courtyard|||
+Civzone_Treasury|||
+Civzone_GuardPost|||
+Civzone_Entrance|||
+Civzone_SecretLibrary|||
+Civzone_Library|||
+Civzone_Plot|||
+Civzone_MarketStall|||
+Civzone_?22?|||
+Civzone_Campground|||
+Civzone_CommandTent|||
+Civzone_Tent|||
+Civzone_CommandTentBld|||
+Civzone_TentBld|||
+Civzone_MechanismRoom|||
+Civzone_DungeonCell|||
+Civzone_AnimalPit|||
+Civzone_ClothPit|||
+Civzone_TanningPit|||
+Civzone_ClothClothingPit|||
+Civzone_LeatherClothingPit|||
+Civzone_BoneCarvingPit|||
+Civzone_GemCuttingPit|||
+Civzone_WeaponsmithingPit|||
+Civzone_BowmakingPit|||
+Civzone_BlacksmithingPit|||
+Civzone_ArmorsmithingPit|||
+Civzone_MetalCraftingPit|||
+Civzone_LeatherworkingPit|||
+Civzone_CarpentryPit|||
+Civzone_StoneworkingPit|||
+Civzone_ForgingPit|||
+Civzone_FightingPit|||
+Civzone_?47?|||
+Civzone_?48?|||
+Civzone_?49?|||
+Civzone_?50?|||
+Civzone_?51?|||
+Civzone_?52?|||
+Civzone_AnimalWorkshop|||
+Civzone_ClothWorkshop|||
+Civzone_TanningWorkshop|||
+Civzone_ClothClothingWorkshop|||
+Civzone_LeatherClothingWorkshop|||
+Civzone_BoneCarvingWorkshop|||
+Civzone_GemCuttingWorkshop|||
+Civzone_WeaponsmithingWorkshop|||
+Civzone_BowmakingWorkshop|||
+Civzone_BlacksmithingWorkshop|||
+Civzone_ArmorsmithingWorkshop|||
+Civzone_MetalCraftingWorkshop|||
+Civzone_LeatherworkingShop|||
+Civzone_CarpentryWorkshop|||
+Civzone_StoneworkingWorkshop|||
+Civzone_ForgingWorkshop|||
+Weapon|||
+Wagon|||
+ScrewPump|:+1:|:+1:|
+Construction|||
+Construction_NONE|||
+Construction_Fortification|||
+Construction_Wall|||
+Construction_Floor|||
+Construction_UpStair|||
+Construction_DownStair|||
+Construction_UpDownStair|||
+Construction_Ramp|||
+Construction_TrackN|||
+Construction_TrackS|||
+Construction_TrackE|||
+Construction_TrackW|||
+Construction_TrackNS|||
+Construction_TrackNE|||
+Construction_TrackNW|||
+Construction_TrackSE|||
+Construction_TrackSW|||
+Construction_TrackEW|||
+Construction_TrackNSE|||
+Construction_TrackNSW|||
+Construction_TrackNEW|||
+Construction_TrackSEW|||
+Construction_TrackNSEW|||
+Construction_TrackRampN|||
+Construction_TrackRampS|||
+Construction_TrackRampE|||
+Construction_TrackRampW|||
+Construction_TrackRampNS|||
+Construction_TrackRampNE|||
+Construction_TrackRampNW|||
+Construction_TrackRampSE|||
+Construction_TrackRampSW|||
+Construction_TrackRampEW|||
+Construction_TrackRampNSE|||
+Construction_TrackRampNSW|||
+Construction_TrackRampNEW|||
+Construction_TrackRampSEW|||
+Construction_TrackRampNSEW|||
+Hatch|||
+GrateWall|||
+GrateFloor|||
+BarsVertical|||
+BarsFloor|||
+GearAssembly|:+1:|:+1:|
+AxleHorizontal|:+1:|:+1:|
+AxleVertical|:+1:|:+1:|
+WaterWheel|:+1:|:+1:|
+Windmill|:+1:|:+1:|
+TractionBench|||
+Slab|||
+Nest|||
+NestBox|||
+Hive|||
+Rollers|||
+Instrument|||
+Bookcase|||
