@@ -55,7 +55,7 @@ Workshop_Loom|:+1:||
 Workshop_Quern|||
 Workshop_Kennels|||
 Workshop_Kitchen|:+1:||
-Workshop_Ashery|:+1:||
+Workshop_Ashery|:+1:|:+1:|
 Workshop_Dyers|:+1:||
 Workshop_Millstone|||
 Workshop_Custom|||
