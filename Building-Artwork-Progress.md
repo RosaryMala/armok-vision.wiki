@@ -36,7 +36,7 @@ Weaponrack|||
 Armorstand|||
 Workshop|||
 Workshop_Carpenters|||
-Workshop_Farmers|:+1:||
+Workshop_Farmers|:+1:|:+1:|
 Workshop_Masons|:+1:|:+1:|
 Workshop_Craftsdwarfs|:+1:||
 Workshop_Jewelers|:+1:|:+1:|
@@ -50,7 +50,7 @@ Workshop_Leatherworks|:+1:||
 Workshop_Tanners|:+1:||
 Workshop_Clothiers|:+1:||
 Workshop_Fishery|:+1:||
-Workshop_Still|:+1:||
+Workshop_Still|:+1:|:+1:|
 Workshop_Loom|:+1:||
 Workshop_Quern|||
 Workshop_Kennels|||
