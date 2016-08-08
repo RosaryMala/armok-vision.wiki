@@ -35,7 +35,7 @@ Box|:+1:|:+1:|
 Weaponrack|||
 Armorstand|||
 Workshop|||
-Workshop_Carpenters|||
+Workshop_Carpenters|:+1:|:+1:|
 Workshop_Farmers|:+1:|:+1:|
 Workshop_Masons|:+1:|:+1:|
 Workshop_Craftsdwarfs|:+1:||
