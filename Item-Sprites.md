@@ -55,7 +55,7 @@ ITEM_WEAPON_SCIMITAR|
 ITEM_WEAPON_AXE_TRAINING|
 ITEM_WEAPON_SWORD_SHORT_TRAINING|
 ITEM_WEAPON_SPEAR_TRAINING|
-ARMOR|https://github.com/JapaMala/armok-vision/blob/master/Assets/StreamingAssets/ItemMeshes/Meph%20Items/ARMOR.png
+ARMOR|[[https://github.com/JapaMala/armok-vision/blob/master/Assets/StreamingAssets/ItemMeshes/Meph%20Items/ARMOR.png]]
 ITEM_ARMOR_BREASTPLATE|
 ITEM_ARMOR_MAIL_SHIRT|
 ITEM_ARMOR_LEATHER|
